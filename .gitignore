@@ -1,0 +1,35 @@
+## .NET 构建产物
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.swp
+
+## 运行时生成的敏感文件（含密码，切勿提交）
+profiles.json
+profiles.json.bak*
+manifests/
+crashes/
+
+## 发布产物
+*.publishsettings
+PublishScripts/
+[Pp]ublish/
+
+## 日志与临时文件
+*.log
+*.tmp
+*.bak
+
+## 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
